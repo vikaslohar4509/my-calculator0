@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Modern Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="calculator">
+
+        <h1>Calculator</h1>
+
+        <!-- Theme Button -->
+        <button id="themeBtn" onclick="toggleTheme()">
+            🌙 Dark Mode
+        </button>
+
+        <!-- History Button -->
+        <button id="historyBtn" onclick="toggleHistory()">
+            🕘 History
+        </button>
+
+        <!-- History Panel -->
+        <div class="history" id="historyPanel">
+
+            <h3>Calculation History</h3>
+
+            <ul id="historyList"></ul>
+
+            <button id="clearHistoryBtn" onclick="clearHistory()">
+                Clear All History
+            </button>
+
+        </div>
+
+        <!-- Scientific Mode Button -->
+        <button id="scientificBtn" onclick="toggleScientific()">
+            Scientific Mode
+        </button>
+
+        <!-- Scientific Buttons -->
+        <div class="scientific-buttons" id="scientificPanel">
+
+            <button onclick="scientific('sin')">sin</button>
+            <button onclick="scientific('cos')">cos</button>
+            <button onclick="scientific('tan')">tan</button>
+            <button onclick="scientific('sqrt')">√</button>
+
+            <button onclick="scientific('square')">x²</button>
+            <button onclick="scientific('pi')">π</button>
+            <button onclick="scientific('log')">log</button>
+            <button onclick="scientific('factorial')">n!</button>
+
+        </div>
+
+<!-- Memory Buttons -->
+<div class="memory-buttons">
+    <button onclick="memoryAdd()">M+</button>
+    <button onclick="memorySubtract()">M−</button>
+    <button onclick="memoryRecall()">MR</button>
+    <button onclick="memoryClear()">MC</button>
+</div>
+
+        <!-- Calculator Display -->
+        <div class="display" id="display">0</div>
+
+<!-- Copy and Paste Buttons -->
+<div class="copy-buttons">
+    <button onclick="copyResult()">📋 Copy Result</button>
+    <button onclick="pasteValue()">📥 Paste</button>
+</div>
+
+        <!-- Calculator Buttons -->
+        <div class="buttons">
+
+            <button onclick="clearDisplay()">AC</button>
+            <button onclick="deleteLast()">DEL</button>
+            <button class="operator" onclick="appendValue('%')">%</button>
+            <button class="operator" onclick="appendValue('/')">÷</button>
+
+            <button onclick="appendValue('7')">7</button>
+            <button onclick="appendValue('8')">8</button>
+            <button onclick="appendValue('9')">9</button>
+            <button class="operator" onclick="appendValue('*')">×</button>
+
+            <button onclick="appendValue('4')">4</button>
+            <button onclick="appendValue('5')">5</button>
+            <button onclick="appendValue('6')">6</button>
+            <button class="operator" onclick="appendValue('-')">−</button>
+
+            <button onclick="appendValue('1')">1</button>
+            <button onclick="appendValue('2')">2</button>
+            <button onclick="appendValue('3')">3</button>
+            <button class="operator" onclick="appendValue('+')">+</button>
+
+            <button onclick="appendValue('0')">0</button>
+            <button onclick="appendValue('00')">00</button>
+            <button onclick="appendValue('.')">.</button>
+            <button class="equal" onclick="calculate()">=</button>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+<button id="undoBtn" onclick="undoCalculation()">
+    ↶ Undo
+</button>
